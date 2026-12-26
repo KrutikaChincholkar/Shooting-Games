@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Zombie Survival: Last Night</title>
+<meta name="claude:search" content="A top-down 2D zombie shooting game for phones and computers. Survive waves across five levels, collect coins, ammo and medical kits, upgrade weapons and reach one of two endings. Twin virtual joysticks on touch, keyboard and mouse on desktop.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="top">
+    <div id="stats">
+      <div class="bar hp"><i id="hpFill"></i><span id="hpText"></span></div>
+      <div class="bar armor"><i id="armorFill"></i></div>
+      <div class="meta"><span id="coinText"></span><span id="waveText"></span></div>
+    </div>
+    <ul id="objectives"></ul>
+    <button id="pauseBtn" aria-label="Pause">II</button>
+  </div>
+  <div id="banner"></div>
+  <div id="actions">
+    <button id="medBtn">✚<small id="medCount">0</small></button>
+    <button id="reloadBtn">⟳<small>Reload</small></button>
+    <button id="sprintBtn">»<small>Sprint</small></button>
+  </div>
+  <button id="weaponBtn"><b id="weaponName"></b><span id="ammoText"></span><small>tap to switch</small></button>
+</div>
+
+<div id="screen"></div>
+
+<script src="game.js"></script>
+</body>
+</html>
